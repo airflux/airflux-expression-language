@@ -1,8 +1,8 @@
 [versions]
-antlr4="4.13.2"
+antlr4 = "4.13.2"
 detekt = "1.23.8"
 dokka = "2.0.0"
-gradle-git-version="3.1.0"
+gradle-git-version = "3.1.0"
 knit = "0.5.0"
 kotest = "5.9.1"
 kotlin = "2.2.0"
@@ -11,7 +11,7 @@ license-report = "2.9"
 pitest = "1.15.0"
 
 [libraries]
-antlr4-core = { module = "org.antlr:antlr4", version.ref = "antlr4" }
+antlr4 = { module = "org.antlr:antlr4", version.ref = "antlr4" }
 knit-test = { module = "org.jetbrains.kotlinx:kotlinx-knit-test", version.ref = "knit" }
 kotest-core = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
 kotest-datatest = { module = "io.kotest:kotest-framework-datatest", version.ref = "kotest" }

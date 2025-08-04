@@ -12,8 +12,12 @@ version = "0.0.1"
 group = "io.github.airflux"
 
 dependencies {
+    implementation(project(":grammar"))
+
     /* Kotlin */
     implementation(kotlin("stdlib"))
+
+    implementation(libs.antlr4)
 
     testImplementation(libs.bundles.kotest)
 }
